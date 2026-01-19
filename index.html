@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ultimate Tic-Tac-Toe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #020208;
+        color: #f8fafc;
+        overflow-x: hidden;
+      }
+      .glass-card {
+        background: rgba(8, 8, 20, 0.9);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(139, 92, 246, 0.15);
+      }
+      .neon-border-purple {
+        border-color: #a855f7;
+        box-shadow: 0 0 20px rgba(168, 85, 247, 0.5), inset 0 0 10px rgba(168, 85, 247, 0.2);
+      }
+      .neon-border-active {
+        border-color: #d8b4fe;
+        box-shadow: 0 0 30px rgba(168, 85, 247, 0.7), inset 0 0 15px rgba(168, 85, 247, 0.3);
+      }
+      .glow-x {
+        text-shadow: 0 0 15px rgba(129, 140, 248, 0.9);
+        color: #818cf8;
+      }
+      .glow-o {
+        text-shadow: 0 0 15px rgba(244, 114, 182, 0.9);
+        color: #f472b6;
+      }
+      .active-board-glow {
+        box-shadow: 0 0 40px -5px rgba(168, 85, 247, 0.6);
+      }
+      
+      /* Neon Grid Lines for Inner Board */
+      .neon-grid-inner {
+        background-color: transparent;
+        position: relative;
+      }
+      
+      /* Horizontal Lines */
+      .neon-grid-line-h {
+        position: absolute;
+        left: 5%;
+        right: 5%;
+        height: 2px;
+        background: #a855f7;
+        box-shadow: 0 0 10px #a855f7, 0 0 20px #a855f7;
+        border-radius: 2px;
+        opacity: 0.4;
+      }
+      
+      /* Vertical Lines */
+      .neon-grid-line-v {
+        position: absolute;
+        top: 5%;
+        bottom: 5%;
+        width: 2px;
+        background: #a855f7;
+        box-shadow: 0 0 10px #a855f7, 0 0 20px #a855f7;
+        border-radius: 2px;
+        opacity: 0.4;
+      }
+      
+      .active-board .neon-grid-line-h,
+      .active-board .neon-grid-line-v {
+        opacity: 0.9;
+        background: #d8b4fe;
+        box-shadow: 0 0 15px #d8b4fe, 0 0 25px #a855f7;
+      }
+
+      /* Custom scrollbar */
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: rgba(255,255,255,0.02);
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(168, 85, 247, 0.3);
+        border-radius: 10px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

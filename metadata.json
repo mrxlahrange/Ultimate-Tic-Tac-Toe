@@ -1,0 +1,5 @@
+
+{
+  "name": "Ultimate Tic-Tac-Toe",
+  "description": "A strategic, nested version of Tic-Tac-Toe where every move determines your opponent's next board. Play locally with a friend on a beautiful, responsive grid."
+}
